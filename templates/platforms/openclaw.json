@@ -1,0 +1,24 @@
+{
+  "platform": "openclaw",
+  "displayName": "OpenClaw",
+  "installType": "full",
+  "folderStructure": {
+    "root": ".openclaw",
+    "skillPath": "skills/ui-ux-pro-max",
+    "filename": "SKILL.md"
+  },
+  "scriptPath": "{baseDir}/scripts/search.py",
+  "frontmatter": {
+    "name": "ui_ux_pro_max",
+    "description": "UI/UX design intelligence for web and mobile applications. Use for design systems, styles, palettes, typography, charts, and UX guidance."
+  },
+  "frontmatterRaw": [
+    "metadata: {\"openclaw\":{\"requires\":{\"bins\":[\"python3\",\"python\"]}}}"
+  ],
+  "sections": {
+    "quickReference": true
+  },
+  "title": "UI/UX Pro Max - Design Intelligence",
+  "description": "Comprehensive design guide for web and mobile applications. Contains 67 styles, 96 color palettes, 57 font pairings, 99 UX guidelines, and 25 chart types across 13 technology stacks. Searchable database with priority-based recommendations.",
+  "skillOrWorkflow": "Skill"
+}
